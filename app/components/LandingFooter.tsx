@@ -74,7 +74,6 @@ export default function LandingFooter() {
             <span>© 2026 Marcaí</span>
             <Link href="/termos" className="hover:text-fg transition-colors duration-150">Termos</Link>
             <Link href="/privacidade" className="hover:text-fg transition-colors duration-150">Privacidade</Link>
-            <Link href="/spool" className="hover:text-fg transition-colors duration-150">Spool</Link>
           </div>
           <span className="text-center sm:text-right">MARCAI TECNOLOGIA LTDA · CNPJ 66.469.940/0001-32 · Barueri/SP</span>
         </div>

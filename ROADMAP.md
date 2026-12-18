@@ -36,8 +36,8 @@ Fases do produto e o que já foi feito. Atualize o status conforme avança.
 
 - **Webhook do Asaas** — 9 eventos tratados, plano sincronizado.
 
-- **Revamp para o Grafite (20/11/2026)** — app, site, página pública, login, planos e a página
-  do Spool no design system Grafite, com o verde Marcaí só como destaque. Fonte do sistema no
+- **Revamp para o Grafite (20/11/2026)** — app, site, página pública, login, planos no design
+  system Grafite, com o verde Marcaí só como destaque. Fonte do sistema no
   lugar da Poppins, modo escuro automático, barra lateral escura, abas em pílula, 404 próprio.
   Novo guia da marca para redes sociais e vídeos (`marketing/BRAND-GUIDE.md`). Ver DECISOES 13.
 

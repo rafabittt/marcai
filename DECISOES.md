@@ -137,7 +137,7 @@ agendando sem login (ver item 14).
 ## 13. Design: Grafite (20/11/2026)
 
 O app, o site e a marca passaram a seguir o **Grafite**, o design system que o Rafa já usa
-no Spool e no Legroom (`~/projects/design/grafite/`). Motivos: um visual só para todos os
+no Legroom (`~/projects/design/grafite/`). Motivos: um visual só para todos os
 apps dele, mais calmo e "Apple", e com modo escuro.
 
 - **O verde virou sinal, não fundo.** Antes ele pintava botão, item ativo, seção e post
